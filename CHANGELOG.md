@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.0.4](https://github.com/utgwkk/gosimplectorgen/compare/v0.0.3...v0.0.4) - 2026-12-01
+
+- Bump github.com/gkampitakis/go-snaps from 0.5.22 to 0.5.23 by @dependabot[bot] in https://github.com/utgwkk/gosimplectorgen/pull/15
+- Bump actions/checkout from 7.0.0 to 7.0.1 by @dependabot[bot] in https://github.com/utgwkk/gosimplectorgen/pull/18
+- Bump Songmu/tagpr from 1.20.0 to 1.21.1 by @dependabot[bot] in https://github.com/utgwkk/gosimplectorgen/pull/24
+- Bump golang.org/x/tools from 0.47.0 to 0.53.0 by @dependabot[bot] in https://github.com/utgwkk/gosimplectorgen/pull/23
+
 ## [v0.0.3](https://github.com/utgwkk/gosimplectorgen/compare/v0.0.2...v0.0.3) - 2026-06-30
 
 - Use relative path for post-edit hook script by @utgwkk in https://github.com/utgwkk/gosimplectorgen/pull/10
