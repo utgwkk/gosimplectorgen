@@ -3,7 +3,7 @@ module github.com/utgwkk/gosimplectorgen
 go 1.26.0
 
 require (
-	github.com/gkampitakis/go-snaps v0.5.23
+	github.com/gkampitakis/go-snaps v0.5.26
 	golang.org/x/tools v0.53.0
 )
 
